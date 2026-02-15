@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HMD Solution | modern business</title>
+  <!-- Font Awesome 6 (free) for clean icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVIGATION BAR (sticky, smooth scroll) -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">HMD<span>Solution</span></a>
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hamburger" id="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">Build beyond tomorrow</h1>
+          <p class="hero-description">We craft digital experiences that blend innovation with clarity.</p>
+          <a href="#contact" class="btn btn-primary">Start a project <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="hero-image">
+          <img src="https://placehold.co/600x400/2a2f4f/white?text=modern+workspace" alt="hero illustration">
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-header">
+          <h2>About HMD Solution</h2>
+          <p>Where strategy meets design — we are a future-ready digital studio.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <i class="fas fa-bullseye about-icon"></i>
+            <h3>Our mission</h3>
+            <p>Empower businesses with clean, performant and accessible web solutions that drive growth.</p>
+          </div>
+          <div class="about-card">
+            <i class="fas fa-handshake about-icon"></i>
+            <h3> collaborative approach</h3>
+            <p>We work side by side with you, ensuring every pixel serves your vision and your users.</p>
+          </div>
+          <div class="about-card">
+            <i class="fas fa-rocket about-icon"></i>
+            <h3>future proof</h3>
+            <p>Modern stack, scalable architecture – built to adapt to tomorrow’s challenges.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION (3 cards) -->
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our expertise</h2>
+          <p>Specialised services to elevate your online presence</p>
+        </div>
+        <div class="services-grid">
+          <!-- card 1 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <h3>web development</h3>
+            <p>Responsive, lightning-fast websites built with modern HTML, CSS & JavaScript. mobile first.</p>
+            <span class="service-tag">frontend + backend</span>
+          </div>
+          <!-- card 2 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h3>Graphic Design</h3>
+            <p>Cross-platform friendly designs that feel native on any device – from watch to desktop.</p>
+            <span class="service-tag">progressive web apps</span>
+          </div>
+          <!-- card 3 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>video Editing</h3>
+            <p>Data‑driven approach to make your brand visible, with clear insights and performance.</p>
+            <span class="service-tag">growth oriented</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION with form validation -->
+    <section id="contact" class="contact">
+      <div class="container contact-container">
+        <div class="section-header">
+          <h2>Let's talk</h2>
+          <p>Have a project in mind? We'd love to hear about it.</p>
+        </div>
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <h3>drop us a line</h3>
+            <p><i class="fas fa-envelope"></i> Muhammadhamad1726@gmail.com</p>
+            <p><i class="fas fa-phone-alt"></i> +923254717088</p>
+            <div class="social-links">
+              <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <input type="text" id="name" placeholder="Your full name" required>
+              <small class="error-message" id="nameError"></small>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" placeholder="Email address" required>
+              <small class="error-message" id="emailError"></small>
+            </div>
+            <div class="form-group">
+              <textarea id="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+              <small class="error-message" id="messageError"></small>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER with social links (already have inside contact, but we add a dedicated footer) -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p class="footer-copy">&copy; 2025 HMD Solution. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+        <a href="#" aria-label="Medium"><i class="fab fa-medium-m"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
